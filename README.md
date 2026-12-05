@@ -3,8 +3,7 @@
 A nine-part coding roadmap, built as a small React app. Pick a part, build something
 small, and keep going.
 
-**Live app:** https://proxima101n.github.io/code-on/ _(placeholder - update after the first
-Pages deploy)_
+**Live app:** https://proxima101n.github.io/code-on/
 
 ## Stack
 
